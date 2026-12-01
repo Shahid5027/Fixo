@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+:root {
+  --bg-page: #fafafa;
+  --bg-surface: #ffffff;
+  --ink-primary: #09090b;
+  --ink-secondary: #52525b;
+  --border-subtle: #e4e4e7;
+}
+
+html,
+body {
+  background-color: var(--bg-page);
+  color: var(--ink-primary);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  -webkit-font-smoothing: antialiased;
+}
+
+.leaflet-container {
+  font-family: inherit;
+  z-index: 1;
+}
+
+@layer utilities {
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
